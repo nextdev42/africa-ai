@@ -1,4 +1,4 @@
-# Africa AI Quest 🇹🇿
+# Africa AI 🇹🇿
 ### AI-Powered Learning and Educational Technology Platform
 
 Africa AI Quest is an educational technology project designed to explore how Artificial Intelligence can support curriculum-based learning, teaching, and student development in Tanzania.
